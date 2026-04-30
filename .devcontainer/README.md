@@ -40,3 +40,4 @@ pre-commit run --all-files
 ```
 
 > For further information here's [Microsoft tutorial about devcontainers.](https://code.visualstudio.com/docs/devcontainers/tutorial)
+> ok
